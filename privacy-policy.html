@@ -13,7 +13,7 @@
 </head>
 <body>
 <h1>Klimb — Privacy Policy</h1>
-<p class="updated">Last updated: November 30, 2026</p>
+<p class="updated">Last updated: December 4, 2026</p>
 
 <p>Klimb ("the app," "we") is a fitness and nutrition coaching app operated by
 Klimb Fitness. This policy explains what data the app handles, where it goes,
@@ -89,7 +89,8 @@ records workouts through Apple Health, which saves them there.</p>
 
 <p><strong>Location.</strong> With your permission, and only while you are
 using the app, Klimb uses your location to: record the route, distance and
-pace of an outdoor activity you start; find trails and routes near you; switch
+pace of an outdoor activity you start; find trails and routes near you; guide
+you to a trail, along it, or back to where you started; switch
 to a gym you have saved a location for and, when you start a gym workout,
 check that the gym profile selected matches where you are (a gym's saved
 location is kept with that gym profile, and you can remove it there); confirm that a trail photo was taken
@@ -97,6 +98,19 @@ on that trail; and — only if you turn on Nearby — match you with people in
 your area. For Nearby, only an approximate grid square several miles across
 is stored, never your exact position. Klimb does not track your location in
 the background.</p>
+
+<p><strong>Directions.</strong> When you ask Klimb to guide you somewhere —
+to the start or end of a trail, or back to where you started — the app sends
+two points, where you are and where you are going (each rounded to about a
+metre), to routing servers run for the OpenStreetMap community by FOSSGIS
+e.V., which send back the route and its turns. If you leave that route, your
+position at that moment is sent again to get a new one. These requests carry
+the app's name and version and nothing about you: no name, email or account.
+Nothing is sent to follow the trail itself once you are on it — its line is
+already on your phone. If you choose "open in Maps" instead, the destination
+is handed to Apple Maps or Google Maps, whichever you picked in Settings.
+Your choices on the activity screen (big-stats view, auto-pause, keeping the
+screen on, turn alerts) are saved with your account.</p>
 
 <p><strong>Your profile and what you share.</strong> If you use the community
 features: your display name, @username, and the optional profile message (a
@@ -136,7 +150,10 @@ a hike, walk or run followed, Klimb compares its route, on your phone, with
 trails mapped around it; to find those trails, a point near the middle of the
 route is sent to the map servers and to Klimb's server. The trail's name, how
 much of it you followed and your time on it are saved with the activity in
-your own account. To check that an activity was done on foot, the steps Apple
+your own account. An activity you start from a trail's page — a ride included
+— is linked to that trail in the same way, so Klimb can show you your own
+efforts on it; these stay in your account, and a ride's time can never be
+added to a leaderboard. To check that an activity was done on foot, the steps Apple
 Health counted during it are read on your phone; the step count is not
 uploaded. If you choose to add a time to a leaderboard, Klimb stores it on
 its server with your account ID, your display name, the trail, the time, the
@@ -144,6 +161,28 @@ date, and the activity's distance, climb and moving time. If you choose to
 share a route as a community trail, Klimb stores the route line (thinned to
 at most 200 points), the name you gave it, its length and climb, your account
 ID and your display name.</p>
+
+<p><strong>Challenges.</strong> If you start a challenge in Crew, Klimb stores
+on its server the name and note you gave it, its goals, its dates, who it is
+open to, its join code and your account ID. If you invite friends, it stores
+who invited whom. If you join a challenge, your account ID is stored as a
+member, and while it runs your phone sends one small record for each of its
+days: for each goal, whether you hit it; for steps, protein and water, how far
+you got as a percentage of your own target (never more than 150%); and, for
+the steps goal only, your step count for that day. For training it sends
+whether you trained or it was a rest day in your plan. For calories and sleep
+it sends hit or missed and nothing else — not what you ate, not how far you
+were from your target, not how long you slept. For a weight goal it sends the
+percentage change in your weight since the challenge started, already limited
+to the pace Klimb counts (about 1% of body weight a week); your weight itself
+is never sent, and Klimb does not count weight change in challenges for anyone
+under 18 or below a healthy weight range. These records are sent while you use the app, for
+today and the three days before it, and only for challenges you have
+joined. About a day after a challenge's last day, Klimb's server works out
+who finished first from those records and, for each person who did, keeps a
+record that they won it: their account ID, the challenge's ID and the day it
+ended. From then on no more daily records are accepted for that
+challenge.</p>
 
 <p><strong>Purchase status.</strong> If you subscribe to Klimb Pro, the
 purchase is processed entirely by Apple. We receive subscription status (not
@@ -162,7 +201,10 @@ already see. When you post, the people who follow you are notified. When you
 give kudos, comment, post in a club, create an event or reply to one, the
 person whose post or event it is receives a notification with your name and a
 short line of what you wrote; a comment also notifies the other people in that
-conversation, and a club post or club event notifies the club's members. These
+conversation, and a club post or club event notifies the club's members. When
+you invite a friend to a challenge, they receive a notification with your name
+and the challenge's name; when you join a challenge, the person who started it
+is told that you joined. These
 notifications are delivered through Expo and Apple and may appear on the
 recipient's lock screen. Each kind can be turned off by the person receiving
 it in Settings → Notifications.</p>
@@ -170,13 +212,26 @@ it in Settings → Notifications.</p>
 <h2>How your data is used</h2>
 <p>Your logs power your own dashboards, plans, and progress tracking. If you
 use Coach K's AI features (chat, meal plans, weekly reviews, plan imports,
-nutrition-label scans, body-composition and muscle photo analysis), the
+nutrition-label scans, meal scans from a photo, meals logged by voice or by
+describing them, body-composition and muscle photo analysis), the
 relevant parts of your fitness context — and the photo or document you submit
 for that feature — are sent to our AI provider (Anthropic) through our own
 server to generate your response. A small copy of each trail photo is checked
 the same way for recognizable faces and unsuitable content before it is
 shown. AI requests are processed to provide the feature and are not used to
-train models per our provider agreement. When you ask Coach K during a workout
+train models per our provider agreement. For a meal scan, what is sent is the
+photo or photos you take or choose (made smaller on your phone first), which
+meal it is, the time of day, and anything you type to correct the estimate;
+Klimb does not keep the photo — only the foods you choose to save are stored
+in your log. For a plan import (a workout plan or a meal plan from a PDF),
+what is sent is the PDF you choose — everything written on it, which can
+include a name, a body weight and a coach's notes; Klimb keeps the plan that
+was read from it in your account, not the file. When you ask for similar
+meals to one in your meal plan, what is sent is that meal, its calories,
+protein, carbs and fat, and any dietary rule the plan states (for example
+"dairy-free"); nothing else about you is added to that request. The
+heart-rate zone a plan sets for a cardio session goes from your phone to your
+own Apple Watch with that session, and nowhere else. When you ask Coach K during a workout
 or a cardio session, the session in progress is part of that context: what you
 are doing, for how long, the speed and incline you set, and your heart rate.
 When you ride, the context also includes your cycling goal, your recent
@@ -278,9 +333,31 @@ to find the trail — so never share a route that starts or ends at your home.
 Klimb asks you to confirm this and declines routes that begin where your
 other activities usually begin, but that check is a safeguard, not a
 guarantee. You can delete a trail you shared at any time.</p>
+<p><strong>Challenges.</strong> A challenge is open to the people its starter
+chose: only the people invited or given its join code; the starter's friends;
+or, for a public challenge, anyone signed in to Klimb. Those people can see
+what the challenge is — its name and note, its goals and dates, the display
+name of the person who started it, and how many people are in it. Its
+leaderboards are shown only to the people who have joined it. On them, each
+member sees every other member's display name and place, how many goals they
+hit, their step count where steps is a goal, a percentage for protein and
+water, hit or missed for calories and sleep, and — in a challenge with a
+weight goal — the percentage change in weight described above. A challenge
+with a weight goal can never be public. If you post a challenge to Crew or
+share its link or picture, the people who see that can open the challenge; an
+invite-only challenge you post becomes joinable by the friends who see the
+post. Leaving a challenge takes your results off its leaderboards. When a
+challenge has finished, the people who were in it are shown who finished
+first.</p>
+<p><strong>Challenges won.</strong> The number of challenges you have
+finished first in is shown as a medal on your profile, to anyone signed in to
+Klimb who opens it, and beside your name on the leaderboards of challenges
+you are in. It is a number only: which challenges they were, who else was in
+them and your results in them are not shown. People you have blocked, and
+people who have blocked you, do not see it.</p>
 <p><strong>Blocking and reporting.</strong> You can block any person — neither
 of you then sees the other — and report any post, comment, profile, photo,
-leaderboard time or community trail.
+leaderboard time, community trail or challenge.
 Content reported by more than one person may be hidden automatically until it
 is reviewed.</p>
 
@@ -295,7 +372,9 @@ confirmation and password reset.</p>
 <p>Some features look things up in public databases: food searches and
 barcodes go to USDA FoodData Central and Open Food Facts; meal pictures come
 from Pixabay; trail and route data comes from OpenStreetMap-based map
-servers, which receive the area being searched; trail pictures are looked up
+servers, which receive the area being searched; directions come from routing
+servers run by FOSSGIS e.V. for the OpenStreetMap community, which receive
+where you are and where you are going; trail pictures are looked up
 on Wikipedia and Wikimedia Commons; and the heights along a route come from
 Open Topo Data. These requests do not include your name, email or account,
 but — like any request on the internet — the service can see the IP address
@@ -326,8 +405,14 @@ in the app, and for anything else contact us at the email below.</p>
 delete all local data in Settings → Reset all data. You can delete your
 account in Settings → Delete account: this removes your account and your
 synced data, together with your profile, posts, comments, shared photos,
-trail photos, leaderboard times, community trails you shared and backed-up
-progress photos. Diagnostic and usage records that no longer identify you may be
+trail photos, leaderboard times, community trails you shared, the challenges
+you started, your results in other people's challenges and backed-up
+progress photos. Leaving a challenge deletes the daily records you sent to
+it. Ending a challenge you started closes it for everyone and deletes the
+daily records its members sent to it. A win already counted for you stays on
+your profile if you later leave that challenge, or if the person who started
+it ends it or deletes their account; your wins are deleted when you delete
+your account. Diagnostic and usage records that no longer identify you may be
 kept. If you cannot use the app, contact us at the email below and we will
 remove your account for you.</p>
 
