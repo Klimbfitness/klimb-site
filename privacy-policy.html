@@ -13,7 +13,7 @@
 </head>
 <body>
 <h1>Klimb — Privacy Policy</h1>
-<p class="updated">Last updated: December 17, 2026</p>
+<p class="updated">Last updated: December 23, 2026</p>
 
 <p>Klimb ("the app," "we") is a fitness and nutrition coaching app operated by
 Klimb Fitness. This policy explains what data the app handles, where it goes,
@@ -95,8 +95,31 @@ example Samsung Health, Google Health (the app that was Fitbit) or Garmin Connec
 which of these to allow, and can change that at any time in Health Connect.
 Klimb only reads from Health Connect; it does not write to it. Klimb for Wear
 OS records a workout on the watch with the watch's own sensors — heart rate,
-distance, calories and, for outdoor workouts, location — and sends the result
-to Klimb on your phone.</p>
+distance, steps, calories and, for outdoor workouts, location — and sends the
+result to Klimb on your phone. If you allow it to see your physical activity,
+it also sends your phone the watch's own count of today's steps, at any time of
+day, so that the step count in Klimb matches your watch. The phone files it under the Klimb account that is
+signed in at that moment. On Android the phone also keeps what the watch
+handed over for 14 days, on the phone only, so that if a different Klimb
+account signs in on the same phone it can be asked whether that workout
+should be added to it too; nothing from this copy is uploaded, and it is
+removed after 14 days.</p>
+
+<p><strong>Blood pressure.</strong> Klimb has a blood pressure tile that is off
+unless you switch it on (Home → Customize). With it on you can type readings
+in: the two numbers, the time and, if you want, your pulse. Klimb reads blood
+pressure from Apple Health (iPhone) or Health Connect (Android) only if you tap
+Connect on that tile and allow it — it is not part of connecting Apple Health
+or Health Connect for anything else, and you can stop it on the blood pressure
+page or in Apple Health / Health Connect at any time. When it is connected,
+Klimb reads the readings that other apps — for example your blood pressure
+monitor's own app — have saved there, with the name of the app that saved each
+one. Klimb does not connect to a monitor itself and never writes blood pressure
+to Apple Health or Health Connect. Your readings are kept on your phone and in
+your Klimb account, so that they show on your other devices; they are deleted
+with your account. They are used only to show you your own readings, averages
+and chart. They are not shown to other people, not posted to Crew, not sent to
+Coach K or any AI service, and not used for advertising.</p>
 
 <p>Klimb for Wear OS has a music page whose buttons play, pause, skip and
 change the volume of whatever is playing on your phone. That needs no
@@ -118,8 +141,18 @@ check that the gym profile selected matches where you are (a gym's saved
 location is kept with that gym profile, and you can remove it there); confirm that a trail photo was taken
 on that trail; and — only if you turn on Nearby — match you with people in
 your area. For Nearby, only an approximate grid square several miles across
-is stored, never your exact position. Klimb does not track your location in
-the background.</p>
+is stored, never your exact position.</p>
+
+<p><strong>Location while your screen is off.</strong> When you start a run,
+ride, walk or hike, Klimb keeps recording its route with GPS if you lock your
+phone or switch to another app, so the activity is complete without a watch or
+any other device. This stops the moment you finish or discard the activity.
+While it is recording, your iPhone shows the location indicator, and an Android
+phone shows a notification ("Klimb is recording your run") that stays until
+you finish. The route stays on your phone and is saved with the activity like
+any other; nothing extra is sent anywhere because the screen was off. Klimb
+only asks for location "while using the app" — never "all the time" — and does
+not use your location in the background at any other time.</p>
 
 <p><strong>Directions.</strong> When you ask Klimb to guide you somewhere —
 to the start or end of a trail, or back to where you started — the app sends
@@ -183,6 +216,23 @@ date, and the activity's distance, climb and moving time. If you choose to
 share a route as a community trail, Klimb stores the route line (thinned to
 at most 200 points), the name you gave it, its length and climb, your account
 ID and your display name.</p>
+
+<p><strong>Routes of your own and GPX files.</strong> You can keep the line of
+an activity you recorded as a route of your own, or bring one in from a GPX
+file. Klimb stores that route — its name, its line (thinned to at most 240
+points), its length, its climb, a note if you write one and, where the recording or the file had them,
+up to 48 heights along the line — with your saved routes in your account,
+so it follows you to another phone. Only you can see it: it has no photos and
+no public leaderboard, it is never matched to a public trail, and its line is
+not sent to the height service. Your times on a route of your own are worked
+out on your phone, from your own recordings, each time you open the route,
+follow it, or finish or open an activity that went along it;
+they are shown only to you and are not stored or sent anywhere. A GPX file you bring in is read on your phone;
+the file itself is not uploaded. When you send an activity or a route as a GPX
+file, Klimb writes the file on your phone and hands it to your phone's share
+sheet — it goes only where you send it. A file made from an activity holds
+the whole line with its times and heights, including where it starts and
+ends, so think before sending one that starts at your home.</p>
 
 <p><strong>Challenges.</strong> If you start a challenge in Crew, Klimb stores
 on its server the name and note you gave it, its goals, its dates, who it is
@@ -266,7 +316,7 @@ settings control whether notification content is shown while it is locked.</p>
 <h2>How your data is used</h2>
 <p>Your logs power your own dashboards, plans, and progress tracking. If you
 use Coach K's AI features (chat, meal plans, weekly reviews, plan imports,
-nutrition-label scans, meal scans from a photo, meals logged by voice or by
+nutrition-label scans, supplement-label scans, meal scans from a photo, meals logged by voice or by
 describing them, body-composition and muscle photo analysis), the
 relevant parts of your fitness context — and the photo or document you submit
 for that feature — are sent to our AI provider (Anthropic) through our own
@@ -468,7 +518,9 @@ between your phone and Klimb on a Wear OS watch, and delivery of notifications);
 notifications); and an email delivery provider for account emails such as
 confirmation and password reset.</p>
 <p>Some features look things up in public databases: food searches and
-barcodes go to USDA FoodData Central and Open Food Facts; meal pictures come
+barcodes go to USDA FoodData Central and Open Food Facts; a supplement's
+barcode goes to the Dietary Supplement Label Database of the U.S. National
+Institutes of Health; meal pictures come
 from Pixabay; trail and route data comes from OpenStreetMap-based map
 servers, which receive the area being searched; directions come from routing
 servers run by FOSSGIS e.V. for the OpenStreetMap community, which receive
